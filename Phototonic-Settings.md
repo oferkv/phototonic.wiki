@@ -12,5 +12,21 @@
 
 **Wrap image list when reaching last or first image**
 \- If the current image is the last image, Next Image action will load the first image. Similarly when the current image is the first image, Previous Image action will load the last image.
-This setting also affects Slide Show. 
+This setting are also effective when in Slide Show. 
+
+**Default quality when saving images**
+\- This parameter controls the image quality when saving an image, where 0 is lowest quality and 100 is highest quality.
+
+**Enable GIF animation**
+\- Enables playing animations in supported files. When this option is active some image manipulation options are not supported.
+
+**Rotate according to Exif orientation**
+\- When Exif data is embeded in the image, Phototonic will display the image according to the Exif orientation tag.
+
+**Add space between thumbnails**
+\- This parameter controls how much additional space is added between thumbnails, this has different effect in the different thumbnail layouts.
+
+**Do not enlarge thumbnails for images smaller than thumbnail size**
+\- When loading the thumbnails, if an image size is smaller than the current thumbnails size, Phototonic will show its original size. This option is useful when viewing thumbnails of icons or other small images.
+
 
