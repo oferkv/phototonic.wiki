@@ -1,4 +1,4 @@
-On some systems, anti aliased fonts look fuzzy. To disable font anti aliasing in Qt5 applications, edit the file ~/.config/fontconfig/fonts.conf with this content: 
+On some systems, anti aliased fonts look fuzzy in Qt5 applications. To disable font anti aliasing in Qt5 applications, edit the file ~/.config/fontconfig/fonts.conf with this content: 
 
     <?xml version="1.0"?>
     <!DOCTYPE fontconfig SYSTEM "fonts.dtd">
